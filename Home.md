@@ -10,6 +10,7 @@ Ce projet concerne la résolution du chanllange [Lemonway chanllange](https://gi
 * Unity      : Pour l'injection de dépendances.
 * log4net    : Pour logger les messages / erreurs.
 * Nunit      : Pour tester l'applications
+* Axo cover  : Pour le code coverage.
 
 3. ### Les consomateurs des services:
 
